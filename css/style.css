@@ -1,0 +1,12 @@
+@charset "utf-8";
+
+body{
+  background-color: pink;
+}
+
+h1,p{
+  text-transform: uppercase;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+}
